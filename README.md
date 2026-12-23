@@ -1,5 +1,14 @@
 # Apple-1 Emulator
 
+## Project Status
+
+**✅ Finished / stable — public.**
+
+- **Done:** Cycle-accurate MOS 6502, Wozmon, Integer BASIC, ACI cassette (verified bit-for-bit vs Woz's 1976 ROM), read/write Disk II + DOS, built-in debugger (single-step, breakpoints, memory view). Native Win32 (Direct2D) build plus a cross-platform SDL2 build.
+- **Unfinished:** Nothing blocking — feature-complete for its scope. Future polish only (more expansion cards, UI niceties).
+
+_Last reviewed: 2026-07-15._
+
 <p align="center">
   <img src="docs/demo.gif" alt="Apple-1 Emulator running, filling the screen with the power-on pattern" width="760">
 </p>
